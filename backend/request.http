@@ -1,0 +1,57 @@
+### 👉 Get all users
+GET http://localhost:5000/user
+
+### 👉 Create a new user
+POST http://localhost:5000/user
+Content-Type: application/json
+
+{
+    "userId": "101",
+    "firstName": "LasyaSri",
+    "lastName": "Murari",
+    "email": "murari@gmail.com"
+}
+
+### 👉 Update user
+PUT http://localhost:5000/user/68da2c910087d5bf5c9a630b
+Content-Type: application/json
+
+{
+    "firstName": "LasyaSri",
+    "lastName": "Murari",
+    "email": "murari@gmail.com"
+}
+
+### 👉 Delete a note of a user
+DELETE http://localhost:5000/user/68da2c910087d5bf5c9a630b
+
+
+### 👉 Get all notes of a user
+GET http://localhost:5000/user/101/notes
+
+### 👉 Create a new note for a user
+POST http://localhost:5000/user/101/notes
+Content-Type: application/json
+
+{
+    "notesId": "201",
+    "title": "Web Programming",
+    "category": "Technical",
+    "content": "Web is an internet page that opens in a website. Websites are opened with the help of www (World Wide Web). Webpages all together make a website.",
+    "dateOfCreation": "{{$datetime iso8601}}",
+    "dateOfModification": "{{$datetime iso8601}}"
+}
+
+### 👉 Update a note of a user
+PUT http://localhost:5000/user/101/notes/201
+Content-Type: application/json
+
+{
+    "title": "Web Programming Updated",
+    "category": "Technical",
+    "content": "Updated content about web programming...",
+    "dateOfModification": "{{$datetime iso8601}}"
+}
+
+### 👉 Delete a note of a user
+DELETE http://localhost:5000/user/101/notes/201
